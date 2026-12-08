@@ -1,0 +1,8 @@
+model = "gpt-5.6-sol"
+model_provider = "teamtoken"   # в корне файла, до первой секции
+
+[model_providers.teamtoken]
+name = "TeamToken"
+base_url = "https://api.teamtoken.store/v1"
+env_key = "TEAMTOKEN_KEY"
+wire_api = "responses"
