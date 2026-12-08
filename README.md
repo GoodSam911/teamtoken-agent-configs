@@ -175,8 +175,23 @@ curl -sS -i https://api.teamtoken.store/v1/chat/completions \
 
 ## Сколько это стоит
 
-- `gpt-5.6-sol`: $0.30 за 1M входных и $0.30 за 1M выходных токенов
-- `gpt-6.1-sol`: $1.00 за 1M входных и $2.00 за 1M выходных
+Цены на 08.12.2026, в долларах за миллион токенов:
+
+| Модель | Вход, за 1M | Выход, за 1M | Кеш, за 1M |
+|---|---|---|---|
+| `gpt-5.6-luna` | $0.10 | $0.10 | $0.10 |
+| `gpt-5.6-sol` | $0.30 | $0.30 | $0.30 |
+| `gpt-5.6-terra` | $0.30 | $0.30 | $0.30 |
+| `gpt-6-astra` | $1.00 | $2.00 | $0.50 |
+| `gpt-6-luna` | $0.20 | $0.20 | $0.20 |
+| `gpt-6-sol` | $1.00 | $2.00 | $0.50 |
+| `gpt-6.1-sol` | $1.00 | $2.00 | $0.50 |
+| `gpt-6.1-terra` | $1.00 | $2.00 | $0.50 |
+| `gpt-6.2-astra` | $0.30 | $0.30 | $0.30 |
+| `gpt-6.2-sol` | $0.30 | $0.30 | $0.30 |
+| `codex-auto-review` | $0.50 | $0.50 | $0.10 |
+| `deepseek-flash` | $0.30 | $1.20 | $0.006 |
+| `deepseek-v4-pro` | $1.32 | $3.96 | $0.044 |
 
 Цены всех моделей: [каталог](https://teamtoken.store/?utm_source=github&utm_medium=repo&utm_campaign=repo-agent-configs&utm_content=20261208). Success-rate каждой модели за 30 дней: [/status](https://teamtoken.store/status?utm_source=github&utm_medium=repo&utm_campaign=repo-agent-configs&utm_content=20261208). Документация и OpenAPI: [/docs](https://teamtoken.store/docs/getting-started?utm_source=github&utm_medium=repo&utm_campaign=repo-agent-configs&utm_content=20261208).
 
